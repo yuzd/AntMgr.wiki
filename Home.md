@@ -10,7 +10,7 @@ https://github.com/yuzd/AntData.ORM
 3. 有用过Autofac这款DI容器， https://github.com/autofac/Autofac
   Autofac.Annotation是我针对Autofc写一个开源扩展，目的是能够像java的Spring框架一样，用标签来控制注入， 摆脱写把很多注入配置代码 https://github.com/yuzd/Autofac.Annotation
 4. 有用过AutoMapper这个组件，没有的话 稍微看下官方文档就好了 https://github.com/AutoMapper/AutoMapper
-5. 虽然我写的view里面的代码采用的是VUE,但是不代表你在写view的时候一定得用vue,也可以直接使用jqury！
+5. 虽然我写的view里面的代码采用的是VUE,但是不代表你在写view的时候一定得用vue,也可以直接使用jquery！
 
 ## 使用本后台能达到什么效果
 1. 开发的页面具体完全的权限拦截功能，不需要复杂的配置按照约定的2点，就可以让开发出来的页面
