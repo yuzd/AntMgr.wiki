@@ -26,3 +26,4 @@ https://github.com/yuzd/AntData.ORM
 
 https://marketplace.visualstudio.com/items?itemName=nainaigu.AntDataVS
 
+这个插件不会建表的哦别误解,这个插件是一键生成dbmodels给ORM框架使用的
