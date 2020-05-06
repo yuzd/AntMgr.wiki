@@ -3,11 +3,11 @@
 
 ### 插件支持的ide
 
- 如果你用visual studio的话请使用
+ 如果你用visual studio的话请使用(支持windows)
  - [vs2019及以上-版本](https://marketplace.visualstudio.com/items?itemName=nainaigu.AntDataGen) 或者 在vs里面搜索 AntDataGen进行安装
 - [vs2019以下版本](https://marketplace.visualstudio.com/items?itemName=nainaigu.AntDataVS) 或者 在vs里面搜索 AntDataVS进行安装
 
-如果你是用Rider的话
+如果你是用Rider的话（支持windows和mac平台）
 - https://plugins.jetbrains.com/plugin/14033
 - 或者在plugins搜索 ormcodegen 进行安装
 
